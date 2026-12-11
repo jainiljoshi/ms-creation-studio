@@ -21,17 +21,6 @@
 }
 
 :root {
-  --paper:#fff;
-  --cream:#f8f6f0;
-  --pale:#f6f7f3;
-  --green:#113a2c;
-  --deep:#0b2c21;
-  --ink:#172a22;
-  --muted:#4d5b53;
-  --gold:#b08b47;
-  --gold-text:#80612b;
-  --edge:#e0e3da;
-  --soft-edge:#e3ddd0;
   --sans:Manrope,"Avenir Next",sans-serif;
   --serif:Bodoni,Didot,Georgia,serif;
   --margin:clamp(20px,5.55vw,80px);
@@ -48,7 +37,7 @@ html {
 
 body {
   margin:0;
-  background:var(--paper);
+  background:var(--page);
   color:var(--ink);
   font:500 16px/1.5 var(--sans);
   -webkit-font-smoothing:antialiased;
@@ -85,7 +74,8 @@ a:hover {
 }
 
 header {
-  border-bottom:1px solid var(--edge);
+  background: var(--deep);
+  border-bottom: 1px solid var(--gold-line);
 }
 
 .navline {
@@ -110,7 +100,7 @@ nav {
   gap:33px;
   font-size:14px;
   font-weight:700;
-  color:var(--green);
+  color:var(--ink);
 }
 
 .nav-cta,.button,.text-link {
@@ -127,8 +117,8 @@ nav {
 .nav-cta {
   justify-self:end;
   padding:10px 14px;
-  border:1px solid #ab9c76;
-  color:var(--deep);
+  border: 1px solid var(--gold-line);
+  color: var(--gold-bright);
 }
 
 .nav-cta svg,.text-link svg {
@@ -137,8 +127,8 @@ nav {
 }
 
 .button {
-  background:var(--green);
-  color:white;
+  background: var(--gold);
+  color: var(--gold-ink);
   padding:14px 18px;
   min-height:49px;
 }
@@ -146,7 +136,7 @@ nav {
 .button svg {
   width:16px;
   height:16px;
-  color:#efce90;
+  color: currentColor;
 }
 
 .text-link {
@@ -165,7 +155,7 @@ nav {
   display:flex;
   align-items:center;
   gap:9px;
-  color:var(--gold-text);
+  color:var(--gold);
 }
 
 .middot {
@@ -225,11 +215,11 @@ nav {
 .cover h1 {
   font:500 clamp(3.4rem,8.25vw,7.55rem)/.98 var(--serif);
   letter-spacing:-.06em;
-  color:var(--green);
+  color:var(--ink);
 }
 
 .cover h1 em {
-  color:#7e6232;
+  color: var(--gold);
   font-weight:500;
 }
 
@@ -241,6 +231,8 @@ nav {
   height:clamp(320px,35vw,500px);
   overflow:hidden;
   background:var(--deep);
+  outline: 1px solid var(--gold-line);
+  outline-offset: -1px;
 }
 
 .cover-visual img {
@@ -254,11 +246,11 @@ nav {
   gap:16px;
   padding:13px 0;
   color:var(--muted);
-  border-bottom:1px solid var(--edge);
+  border-bottom:1px solid var(--line);
 }
 
 .image-note b {
-  color:var(--gold-text);
+  color:var(--gold);
 }
 
 .gallery {
@@ -276,7 +268,7 @@ nav {
 .section-title h2,.amenities h2 {
   font:500 clamp(2.7rem,5vw,4.55rem)/1 var(--serif);
   letter-spacing:-.049em;
-  color:var(--green);
+  color:var(--ink);
   margin-top:8px;
 }
 
@@ -299,7 +291,7 @@ nav {
 
 .set-image {
   overflow:hidden;
-  background:#f0f0ea;
+  background: var(--surface);
 }
 
 .set-image img {
@@ -312,18 +304,18 @@ nav {
   gap:12px;
   align-items:start;
   padding:13px 0 15px;
-  border-bottom:1px solid var(--edge);
+  border-bottom:1px solid var(--line);
 }
 
 .set-index {
   padding-top:5px;
-  color:var(--gold-text);
+  color:var(--gold);
 }
 
 .set-name h3 {
   font:500 29px/1.04 var(--serif);
   letter-spacing:-.036em;
-  color:var(--green);
+  color:var(--ink);
 }
 
 .set-name p {
@@ -334,9 +326,9 @@ nav {
 }
 
 .amenities {
-  background:var(--cream);
+  background:var(--surface);
   padding-block:59px;
-  border-block:1px solid var(--soft-edge);
+  border-block:1px solid var(--line);
 }
 
 .amenity-layout {
@@ -365,16 +357,16 @@ nav {
   display:flex;
   align-items:center;
   gap:10px;
-  border-bottom:1px solid var(--soft-edge);
+  border-bottom:1px solid var(--line);
   padding:1px 0 11px;
-  color:var(--green);
+  color:var(--ink);
   font-size:13px;
   font-weight:700;
 }
 
 .amenities li svg {
   flex:none;
-  color:var(--gold-text);
+  color:var(--gold);
 }
 
 address {
@@ -382,8 +374,8 @@ address {
 }
 
 footer {
-  border-top:1px solid var(--edge);
-  background:white;
+  border-top:1px solid var(--line);
+  background: var(--deep);
   color:var(--muted);
 }
 
@@ -504,8 +496,8 @@ footer {
 }
 
 .rental-section {
-  background:#fff;
-  color:var(--green);
+  background: var(--page);
+  color:var(--ink);
   padding-block:70px 79px;
 }
 
@@ -524,19 +516,19 @@ footer {
   flex-direction:column;
   align-items:flex-start;
   padding:28px 33px 31px;
-  border:1px solid #ded7c9;
+  border: 1px solid var(--line);
   min-width:0;
   scroll-margin-top:22px;
 }
 
 .studio-location {
-  background:#faf8f3;
+  background: var(--surface);
 }
 
 .inquiry {
-  background:var(--deep);
-  border-color:var(--deep);
-  color:white;
+  background: var(--raised);
+  border-color: var(--gold-line);
+  color: var(--ink);
 }
 
 .panel-icon {
@@ -544,14 +536,13 @@ footer {
   place-items:center;
   width:42px;
   height:42px;
-  border:1px solid #d9c8a6;
-  color:var(--gold-text);
+  border: 1px solid var(--gold-line);
+  color:var(--gold);
   margin-bottom:15px;
 }
 
 .inquiry .panel-icon {
-  color:#e4c382;
-  border-color:#6e704d;
+  color: var(--gold-bright);
 }
 
 .rental-panel h3 {
@@ -570,16 +561,16 @@ footer {
   margin-top:auto;
   min-height:43px;
   padding:9px 12px;
-  border:1px solid #bba67e;
-  color:var(--green);
+  border: 1px solid var(--gold-line);
+  color: var(--gold-bright);
 }
 
 .rental-panel .text-link svg {
-  color:var(--gold-text);
+  color:var(--gold);
 }
 
 .inquiry>p {
-  color:#e0e8e1;
+  color: var(--muted);
   font-size:15px;
   margin-bottom:18px;
 }
@@ -603,11 +594,13 @@ footer {
   align-items:center;
   gap:8px;
   padding:8px 13px;
-  border:1px solid #697153;
+  border: 1px solid var(--gold-line);
+  background: var(--deep);
+  color: var(--gold-bright);
 }
 
 .rental-phone-links svg {
-  color:#e4c382;
+  color: var(--gold);
   flex:none;
   width:14px;
   height:14px;
@@ -667,12 +660,21 @@ footer {
 }
 
 a:focus-visible {
-  outline:2px solid #80612b;
+  outline: 2px solid var(--gold-bright);
   outline-offset:4px;
 }
 
-.inquiry a:focus-visible {
-  outline-color:#e4c382;
+.button:hover {
+  background: var(--gold-bright);
+}
+
+.nav-cta:hover,
+.rental-panel .text-link:hover {
+  background: var(--raised);
+}
+
+.rental-phone-links a:hover {
+  border-color: var(--gold-bright);
 }
 
 .skip-link {
@@ -681,8 +683,8 @@ a:focus-visible {
   left:12px;
   top:12px;
   padding:12px 16px;
-  background:#fff;
-  color:#113a2c;
+  background: var(--gold);
+  color: var(--gold-ink);
   transform:translateY(-160%);
 }
 
