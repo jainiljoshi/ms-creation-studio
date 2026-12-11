@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Prepare a rental brief for your Atlanta studio shoot.">
+  <title>Plan Your Shoot | MS Creation Studio</title>
+  <link rel="stylesheet" href="../assets/studio.css">
+  <script src="../assets/studio.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html"><img alt="MS Creation Studio" src="../assets/studio-logo.png" width="918" height="236"></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden><span></span>Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="../sets/index.html">The sets</a><a href="../how-to-rent/index.html">How to rent</a><a href="../faq/index.html">FAQ</a>
+      <a class="button header-cta" href="index.html" aria-current="page">Plan a shoot</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="wrap interior-heading">
+  <p class="eyebrow">Rental brief</p>
+  <h1>Plan your <em>shoot.</em></h1>
+  <p class="lede">Prepare your details for when bookings open.</p>
+</section>
+<section class="wrap planning-layout">
+  <form class="brief-form" data-brief-form hidden>
+    <div class="form-grid">
+      <label>Studio set
+        <select name="set" required><option value="">Choose a set</option><option value="white-cyclorama">White Cyclorama</option><option value="luxury-lifestyle">Luxury Lifestyle Set</option><option value="podcast">Podcast Set</option><option value="green-screen">Green Screen</option><option value="cinematic-dark-room">Cinematic Dark Room</option><option value="multi-color-backdrop">Multi-Color Backdrop</option></select>
+      </label>
+      <label>Shoot type
+        <select name="type" required><option value="">Choose a shoot type</option><option>Photography</option><option>Film or video</option><option>Podcast</option><option>Other</option></select>
+      </label>
+      <label>Preferred date <span>(optional)</span><input type="date" name="date"></label>
+      <label>Session length <span>(optional)</span><input type="number" name="hours" min="0.5" step="0.5" max="24" placeholder="Hours"></label>
+      <label>Crew size <span>(optional)</span><input type="number" name="crew" min="1" max="999" step="1" placeholder="Number of people"></label>
+      <label class="wide-field">Shoot notes <span>(optional)</span><textarea name="notes" rows="4" maxlength="700" placeholder="Lighting, audio, backdrops, or another set"></textarea></label>
+    </div>
+    <button class="button" type="submit">Create my brief</button>
+  </form>
+  <div class="brief-result" data-brief-result hidden>
+    <h2>Welcome to the planning stage.</h2>
+    <p data-empty-brief>Fill in your shoot details to create a brief you can copy or download.</p>
+    <div class="brief-actions" data-brief-actions hidden>
+      <label for="brief-text" class="visually-hidden">Your rental brief</label>
+      <textarea id="brief-text" rows="11" readonly></textarea>
+      <div><button class="button" type="button" data-copy>Copy brief</button><button class="text-link" type="button" data-download>Download text</button></div>
+    </div>
+    <p class="form-status" role="status" data-brief-status></p>
+  </div>
+  <noscript><p>Choose a set, then note your shoot type, date, session length, crew size, and any equipment needs. Enable JavaScript to copy or download a brief from this page.</p></noscript>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><a class="brand" href="../index.html"><img src="../assets/studio-logo.png" alt="MS Creation Studio" width="918" height="236" loading="lazy"></a><p>Cumming, Georgia</p></div>
+    <nav aria-label="Footer">
+      <a href="../sets/index.html">The sets</a>
+      <a href="../how-to-rent/index.html">How to rent</a>
+      <a href="../faq/index.html">FAQ</a>
+      <a href="../index.html#visit">Rental inquiries &amp; location</a>
+    </nav>
+    <p class="footer-status">Opening soon</p>
+  </div>
+</footer>
+
+</body>
+</html>
