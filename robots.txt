@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Sitemap: https://jainiljoshi.github.io/ms-creation-studio/sitemap.xml

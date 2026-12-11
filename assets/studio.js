@@ -110,3 +110,30 @@ if (form && result) {
     status.textContent = "Brief downloaded.";
   });
 }
+
+const preferredSet = document.querySelector("[data-preferred-set]");
+const briefLink = document.querySelector("[data-brief-link]");
+const setFromURL = new URLSearchParams(location.search).get("set");
+if (preferredSet && [...preferredSet.options].some((option) => option.value === setFromURL)) {
+  preferredSet.value = setFromURL;
+}
+if (briefLink && setFromURL && /^[a-z-]{1,50}$/.test(setFromURL)) {
+  const target = new URL(briefLink.href);
+  target.searchParams.set("set", setFromURL);
+  briefLink.href = target.href;
+}
+
+const viewer = document.querySelector("[data-image-viewer]");
+if (viewer && typeof viewer.showModal === "function") {
+  const viewing = viewer.querySelector("[data-viewer-photo]");
+  document.querySelectorAll(".gallery-image").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      viewing.src = link.href;
+      viewing.alt = link.querySelector("img").alt;
+      viewer.showModal();
+    });
+  });
+  viewer.querySelector("[data-close-viewer]").addEventListener("click", () => viewer.close());
+}
